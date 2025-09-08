@@ -63,6 +63,6 @@ At the end of training, the notebook displays a grid of MNIST samples with their
 
  Implement data augmentation
 
-🧑‍💻 Author
 
-Developed by [Your Name]
+
+Developed by Mandip
